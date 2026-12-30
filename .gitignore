@@ -1,0 +1,16 @@
+**/.terraform/*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Terraform plan files
+*.tfplan
+
+# Terraform CLI configuration
+.terraformrc
+terraform.rc	
